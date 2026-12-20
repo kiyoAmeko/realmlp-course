@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=70"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "realmlp-course"
+version = "1.0.0"
+description = "A paired replication of six entries in RealMLP Table D.5"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "pytabkit==1.0.0", "torch==2.5.1", "numpy==1.26.4",
+  "pandas==2.2.3", "scipy==1.13.1", "scikit-learn==1.5.2",
+  "matplotlib==3.9.4", "psutil==6.1.1", "catboost==1.2.8",
+  "cloudpickle>=3", "pytorch-lightning==2.4.0", "skorch==1.0.0",
+  "torchmetrics==1.5.2"
+]
+
+[project.optional-dependencies]
+dev = ["ruff==0.12.12","pytest==8.4.2"]
+
+[project.scripts]
+realmlp-course = "realmlp_course.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 79
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E4","E7","E9","F","I","B","UP"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

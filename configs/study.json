@@ -1,0 +1,35 @@
+{
+  "paper": "NeurIPS 2024, Table D.5, DOI 10.52202/079017-0837",
+  "upstream_commit": "583d1c514c1ef1a77b689761fe0ba77a42d4f3c8",
+  "pytabkit": "1.0.0",
+  "data": {
+    "car": {
+      "task": 359960, "dataset": 40975, "version": 3, "n": 1728,
+      "p": 6, "classes": ["unacc","acc","good","vgood"],
+      "codes": [["vhigh","high","med","low"],["vhigh","high","med","low"],
+        ["2","3","4","5more"],["2","4","more"],["small","med","big"],["low","med","high"]],
+      "url":"https://openml.org/data/v1/download/18116966/car.arff",
+      "sha256":"0a9d54851efdfd38878c900ca46d959e911d3ef118ab7999c4eae8ff62eb2ba4",
+      "paper_error": {"real":[0.008,0.006],"mlp":[0.011,0.006],"cat":[0.019,0.009]}
+    },
+    "mfeat": {
+      "task":359961, "dataset":12, "version":1, "n":2000, "p":216,
+      "classes":["1","2","3","4","5","6","7","8","9","10"],
+      "url":"https://openml.org/data/v1/download/12/mfeat-factors.arff",
+      "sha256":"609d8f01dbf3f34a953617cc3586ddbb897d98013eba4ef4a4bf73791205ae5c",
+      "paper_error":{"real":[0.016,0.004],"mlp":[0.029,0.005],"cat":[0.021,0.004]}
+    }
+  },
+  "train_seeds":[42,3407,2026,17,173,241,907,1069,1531,8243],
+  "subsample_seed":91000,
+  "fractions":[25,50,75],
+  "epsilon":[0.0,0.05],
+  "analysis_splits":3,
+  "threads":1,
+  "models": {
+    "cat": {"class":"CatBoost_TD_Classifier","label":"CatBoost-TD","args":{"n_estimators":1000,"early_stopping_rounds":300,"max_depth":7,"lr":0.08}},
+    "mlp": {"class":"MLP_RTDL_D_Classifier","label":"MLP-D","args":{"max_epochs":1000,"es_patience":20,"optimizer__weight_decay":0.01}},
+    "real":{"class":"RealMLP_TD_Classifier","label":"RealMLP-TD","args":{"n_epochs":256,"batch_size":256,"lr":0.04,"use_ls":true,"ls_eps":0.1,"use_early_stopping":false}}
+  },
+  "smoke":{"cat":{"n_estimators":4},"mlp":{"max_epochs":2},"real":{"n_epochs":2}}
+}
