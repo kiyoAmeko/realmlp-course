@@ -1,0 +1,56 @@
+[
+  {
+    "id": "E1_car_cat_s00_r42_p100",
+    "n": 345,
+    "max_abs": 2.9779052779232984e-08,
+    "error": 0.03768115942028986,
+    "catboost_effective": {
+      "random_strength": 0,
+      "depth": 7,
+      "iterations": 1000,
+      "od_wait": 300,
+      "od_type": "Iter",
+      "eval_metric": "ZeroOneLoss",
+      "learning_rate": 0.07999999821186066
+    }
+  },
+  {
+    "id": "E1_car_mlp_s00_r42_p100",
+    "n": 345,
+    "max_abs": 2.9688262959126632e-08,
+    "error": 0.020289855072463767
+  },
+  {
+    "id": "E2_car_real_s00_r42_p100_e10",
+    "n": 345,
+    "max_abs": 2.9283905078614225e-08,
+    "error": 0.017391304347826087
+  },
+  {
+    "id": "E1_mfeat_cat_s00_r42_p100",
+    "n": 400,
+    "max_abs": 2.9065704398867354e-08,
+    "error": 0.0225,
+    "catboost_effective": {
+      "random_strength": 0,
+      "depth": 7,
+      "iterations": 1000,
+      "od_wait": 300,
+      "od_type": "Iter",
+      "eval_metric": "ZeroOneLoss",
+      "learning_rate": 0.07999999821186066
+    }
+  },
+  {
+    "id": "E1_mfeat_mlp_s00_r42_p100",
+    "n": 400,
+    "max_abs": 2.9763031039742316e-08,
+    "error": 0.02
+  },
+  {
+    "id": "E2_mfeat_real_s00_r42_p100_e10",
+    "n": 400,
+    "max_abs": 2.9730224615498457e-08,
+    "error": 0.0175
+  }
+]
