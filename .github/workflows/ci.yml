@@ -1,0 +1,44 @@
+name: Python checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: smoke-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      OMP_NUM_THREADS: "1"
+      OPENBLAS_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+      PYTHONHASHSEED: "0"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install locked CPU stack
+        run: |
+          python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.5.1+cpu
+          python -m pip install -r requirements.txt
+          python -m pip install --no-deps --no-build-isolation -e .
+          python -m pip check
+      - name: Quality checks
+        run: |
+          ruff check .
+          ruff format --check .
+          python -m realmlp_course data --download
+          python -m pytest -q
+      - name: End-to-end smoke
+        run: |
+          python -m realmlp_course train --phase E0 --workers 2 --out work/ci
+          python -m realmlp_course audit --phase E0 --out work/ci
