@@ -34,7 +34,7 @@ def parser() -> argparse.ArgumentParser:
             p.add_argument(
                 "--phase",
                 default="E0" if name == "train" else "all",
-                help="E0, E1, E2, E3, E5, D1 or all. E4 is logged automatically.",
+                help="E0, E1, E2, E3, E5, D1 or all. E4 is automatic.",
             )
             p.add_argument("--data", choices=["car", "mfeat"])
             p.add_argument("--model", choices=["real", "mlp", "cat"])
@@ -49,7 +49,7 @@ def parser() -> argparse.ArgumentParser:
             p.add_argument(
                 "--trust-local",
                 action="store_true",
-                help="Only for personally verified checkpoints. Loading pickle may execute code.",
+                help="Trusted models only. Pickle can execute code.",
             )
     return root
 
@@ -114,9 +114,7 @@ def main() -> None:
         from .audit import replay
 
         if not args.trust_local:
-            raise SystemExit(
-                "Read the checkpoint warning in README before using --trust-local"
-            )
+            raise SystemExit("Read README before using --trust-local")
         if not args.id:
             selected = [
                 r for r in selected if r.phase in ("E1", "E2") and r.split == 0

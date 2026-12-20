@@ -21,7 +21,7 @@ from .study import CONFIG, Run, design, read, sha, write
 
 
 def classifier(r: Run, cfg: dict, dest: Path) -> object:
-    """Construct one official estimator. The test set is never passed."""
+    """Construct the official estimator without test inputs."""
     spec = cfg["models"][r.model]
     kw = dict(
         spec["args"],
@@ -45,7 +45,7 @@ def classifier(r: Run, cfg: dict, dest: Path) -> object:
 
 
 def selection(est: object, key: str, dest: Path) -> dict:
-    """Inspect the selected epoch or tree count and save available history."""
+    """Save the model selection rule and available trace."""
     alg = est.alg_interface_
     params = alg.fit_params[0]
     if key == "real":
@@ -70,7 +70,7 @@ def selection(est: object, key: str, dest: Path) -> dict:
 
 
 def execute(run: Run, dest: Path, save: bool) -> None:
-    """Train and store predictions, resources and a verifiable receipt."""
+    """Fit and store scores, resources and predictions."""
     cfg = read(CONFIG)
     if version("pytabkit") != cfg["pytabkit"]:
         raise ValueError("Expected PyTabKit " + cfg["pytabkit"])

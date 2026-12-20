@@ -39,7 +39,7 @@ class NumericMLP:
         y_val: np.ndarray,
         cat_indicator: list[bool],
     ) -> Self:
-        """Fit on training inputs, transform the held-out validation set."""
+        """Fit the transform on training rows only."""
         if any(cat_indicator):
             raise ValueError("Numeric columns only")
         self.transformer.fit(x)

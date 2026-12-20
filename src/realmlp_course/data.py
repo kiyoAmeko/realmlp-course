@@ -33,7 +33,7 @@ def source(meta: dict, download: bool = False) -> Path:
 
 
 def load(meta: dict) -> tuple[np.ndarray, np.ndarray]:
-    """Parse fixed ARFF schemas. Reject missing or unexpected duplicate counts."""
+    """Reject unexpected input schemas and duplicate counts."""
     text = source(meta).read_text(encoding="utf-8")
     offset = text.lower().index("@data") + 5
     df = pd.read_csv(
@@ -106,7 +106,7 @@ def partition(x: np.ndarray, y: np.ndarray, run: Run, base: int) -> dict:
 def group_duplicates(
     x: np.ndarray, y: np.ndarray, parts: list[np.ndarray]
 ) -> list:
-    """Co-locate identical vectors using deterministic same-class swaps."""
+    """Co-locate identical vectors using same-class swaps."""
     _, groups, counts = np.unique(
         x, axis=0, return_inverse=True, return_counts=True
     )

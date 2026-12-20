@@ -12,7 +12,7 @@ from .study import CONFIG, design, read, write
 
 
 def describe(values: pd.Series) -> dict:
-    """Summarize fractions, reporting differences in percentage points."""
+    """Report errors in percent and gaps in percentage points."""
     a = values.to_numpy(dtype=float) * 100
     if len(a) < 2 or not np.isfinite(a).all():
         raise ValueError("Insufficient or non-finite observations")
@@ -95,7 +95,7 @@ def save_table(folder: Path, name: str, df: pd.DataFrame) -> None:
 
 
 def aggregate(out: Path) -> None:
-    """Generate all publication tables from checked per-run artifacts."""
+    """Generate tables from checked experimental artifacts."""
     cfg = read(CONFIG)
     data = audit(out)
     dst = out / "tables"

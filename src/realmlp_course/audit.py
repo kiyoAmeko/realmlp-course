@@ -1,4 +1,4 @@
-"""Verify independent provenance, probabilities, scores and model replay."""
+"""Verify provenance, probabilities, scores and model replay."""
 
 from dataclasses import asdict
 from pathlib import Path
@@ -12,7 +12,7 @@ from .study import CONFIG, Run, design, read, sha
 
 
 def locate(out: Path, r: Run) -> Path:
-    """Prefer the preregistered strict variant, regardless of its score."""
+    """Use the strict variant without inspecting its score."""
     if r.model == "mlp" and r.data == "mfeat" and (out / "strict").is_dir():
         out = out / "strict"
     return out / "raw" / r.name
@@ -37,7 +37,7 @@ def receipt(folder: Path) -> tuple[Path, dict]:
 def check_prediction(
     frame: pd.DataFrame, order: list, y: np.ndarray, k: int
 ) -> dict:
-    """Compare row keys, true labels and probability-derived decisions."""
+    """Check row keys, labels and probability-derived decisions."""
     np.testing.assert_array_equal(frame.row, order)
     np.testing.assert_array_equal(frame.truth, y[order])
     p = frame[[f"p{j}" for j in range(k)]].to_numpy()
@@ -56,7 +56,7 @@ def verify(
     meta: dict,
     strict: bool = True,
 ) -> dict:
-    """Recompute recorded validation and test metrics. Reject any mismatch."""
+    """Verify both validation and test metrics."""
     path, rec = receipt(folder)
     cfg = read(path / "config.json")
     if (
@@ -96,7 +96,7 @@ def verify(
 
 
 def audit(out: Path, runs: list[Run] | None = None) -> pd.DataFrame:
-    """Validate complete predeclared runs and reconstruct splits from inputs."""
+    """Rebuild every registered split and verify raw outputs."""
     cfg = read(CONFIG)
     arrays = {key: load(spec) for key, spec in cfg["data"].items()}
     rows = []
@@ -113,7 +113,7 @@ def audit(out: Path, runs: list[Run] | None = None) -> pd.DataFrame:
 
 
 def replay(out: Path, job: Run) -> dict:
-    """Reload a trusted checkpoint, comparing its full test distribution."""
+    """Reload a trusted checkpoint and compare test predictions."""
     import cloudpickle
     import torch
 

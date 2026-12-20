@@ -45,11 +45,14 @@ class Run:
 
     @property
     def name(self) -> str:
-        """Stable ID including split, seed, train fraction and smoothing."""
+        """Encode split, seed, subset and smoothing in the ID."""
         suffix = (
             f"_e{round(100 * self.eps):02d}" if self.model == "real" else ""
         )
-        return f"{self.phase}_{self.data}_{self.model}_s{self.split:02d}_r{self.seed}_p{self.pct:03d}{suffix}"
+        return (
+            f"{self.phase}_{self.data}_{self.model}_s{self.split:02d}"
+            f"_r{self.seed}_p{self.pct:03d}{suffix}"
+        )
 
 
 def design(cfg: dict) -> list[Run]:

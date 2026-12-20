@@ -1,4 +1,4 @@
-"""Render the same plots on an offline Linux machine without CJK fonts."""
+"""Render result figures offline without CJK fonts."""
 
 from pathlib import Path
 
@@ -78,7 +78,8 @@ def render(out: Path) -> None:
     names = list(COLORS)
     fig, axes = panels(
         "01   |   Six comparisons against Table D.5",
-        "Lower is better. Local bars show one sample SD over 10 splits. Paper bars show the reported 95% CI half-width.",
+        "Lower is better. Local bars show one sample SD over 10 "
+        "splits. Paper bars show the reported 95% CI half-width.",
     )
     for key, ax in zip(NAMES, axes, strict=True):
         d = main[main.data == key].set_index("model").loc[names]
@@ -112,7 +113,8 @@ def render(out: Path) -> None:
     pairs = pd.read_csv(src / "paired_raw.csv")
     fig, axes = panels(
         "02   |   Is the advantage consistent across splits?",
-        "Each point compares the same held-out rows. Above zero favors RealMLP-TD. The dashed guide marks a tie.",
+        "Each point compares the same held-out rows. Above zero "
+        "favors RealMLP-TD. The dashed guide marks a tie.",
     )
     for key, ax in zip(NAMES, axes, strict=True):
         ax.axhline(0, color="#687887", lw=1.15, ls="--")
@@ -143,7 +145,9 @@ def render(out: Path) -> None:
             "04   |   Learning curves under reduced data"
             if is_ext
             else "03   |   Label smoothing at fixed learning rate",
-            "Mean and one sample SD over the same first three splits. The validation and test samples stay fixed within each split.",
+            "Mean and one sample SD over the same first three splits. "
+            "The validation and test samples stay fixed within each "
+            "split.",
         )
         for key, ax in zip(NAMES, axes, strict=True):
             for j, model in enumerate(names if is_ext else ["real"]):
@@ -174,7 +178,9 @@ def render(out: Path) -> None:
     resources = pd.read_csv(src / "resources.csv")
     fig, axes = panels(
         "05   |   CPU resource use",
-        "Mean over 10 main runs. Fit time excludes import and prediction. RSS includes libraries and the Python runtime.",
+        "Mean over 10 main runs. Fit time excludes import and "
+        "prediction. RSS includes libraries and the Python "
+        "runtime.",
     )
     for ax, field, title, unit in zip(
         axes,
@@ -232,7 +238,9 @@ def render(out: Path) -> None:
     fig.text(
         0.026,
         0.886,
-        "Counts over 10 test splits. Rows show true classes. Shading shows the fraction within a row. Samples may recur.",
+        "Counts over 10 test splits. Rows show true classes. "
+        "Shading shows the fraction within a row. Samples may "
+        "recur.",
         fontsize=10.3,
         color="#466278",
     )

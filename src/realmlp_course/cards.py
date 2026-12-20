@@ -60,7 +60,7 @@ def compare_uci(key: str, spec: dict, x: np.ndarray, y: np.ndarray) -> dict:
 
 
 def cards(download: bool, check_uci: bool, dest: Path) -> None:
-    """Write facts, counts and extrema only. No fitted training statistics."""
+    """Write descriptive statistics without fitting transforms."""
     for key, meta in read(CONFIG)["data"].items():
         file = source(meta, download)
         x, y = load(meta)

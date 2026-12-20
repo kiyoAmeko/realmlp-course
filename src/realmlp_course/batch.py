@@ -14,7 +14,7 @@ from .study import CONFIG, ROOT, Run, design, read, sha, write
 
 
 def train(r: Run, out: Path, workers: int, save_all: bool = False) -> bool:
-    """Never overwrite a failed attempt. Resume only matching results."""
+    """Preserve failed attempts. Resume matching results."""
     root = out / "raw" / r.name
     if (root / "done.json").exists():
         receipt = read(root / "done.json")
@@ -101,7 +101,7 @@ def train(r: Run, out: Path, workers: int, save_all: bool = False) -> bool:
 def launch(
     runs: list[Run], out: Path, workers: int, save_all: bool = False
 ) -> None:
-    """Use independent processes for each fit. Include package provenance."""
+    """Isolate each fit and record package provenance."""
     if out.is_absolute() or ".." in out.parts or not runs:
         raise ValueError("Pass a relative path and a nonempty job list")
     out.mkdir(parents=True, exist_ok=True)

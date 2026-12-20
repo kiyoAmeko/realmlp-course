@@ -1,4 +1,4 @@
-"""Check the portable SHA-256 manifest without importing ML libraries."""
+"""Check the SHA-256 manifest using the standard library."""
 
 import argparse
 import hashlib

@@ -1,4 +1,4 @@
-"""Quantify replication differences against saved primary predictions."""
+"""Compare fresh predictions with the saved reference."""
 
 from argparse import ArgumentParser
 from pathlib import Path
@@ -11,7 +11,7 @@ from realmlp_course.study import CONFIG, design, read
 
 
 def main() -> None:
-    """Verify input row identity, then compare labels and probabilities."""
+    """Check row order, then compare classes and probabilities."""
     cli = ArgumentParser()
     cli.add_argument("--reference", type=Path, default=Path("results"))
     cli.add_argument("--repeat", type=Path, default=Path("work/check"))
