@@ -37,6 +37,10 @@ def classifier(r: Run, cfg: dict, dest: Path) -> object:
         kw.update(tmp_folder=str(dest / "scratch"))
     if r.phase == "E0":
         kw.update(cfg["smoke"][r.model])
+    if r.model == "mlp" and r.data == "mfeat":
+        from .strict import NumericMLP
+
+        return NumericMLP(**kw)
     return getattr(pytabkit, spec["class"])(**kw)
 
 

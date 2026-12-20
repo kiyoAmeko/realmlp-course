@@ -119,7 +119,14 @@ def launch(
             f.name: sha(f)
             for f in (ROOT / "src/realmlp_course").glob("*.py")
             if f.name
-            in ["study.py", "data.py", "worker.py", "batch.py", "metrics.py"]
+            in [
+                "study.py",
+                "strict.py",
+                "data.py",
+                "worker.py",
+                "batch.py",
+                "metrics.py",
+            ]
         },
     )
     if Path("/proc/cpuinfo").exists():
