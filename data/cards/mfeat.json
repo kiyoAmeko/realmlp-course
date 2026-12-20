@@ -1,0 +1,75 @@
+{
+  "task": 359961,
+  "dataset": 12,
+  "version": 1,
+  "input_sha256": "609d8f01dbf3f34a953617cc3586ddbb897d98013eba4ef4a4bf73791205ae5c",
+  "url": "https://openml.org/data/v1/download/12/mfeat-factors.arff",
+  "checked_utc": "2026-12-20T05:34:40.341857+00:00",
+  "rows": 2000,
+  "features": 216,
+  "dtype": "float32",
+  "classes": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+  ],
+  "counts": [
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200
+  ],
+  "duplicate_groups": [
+    [
+      1148,
+      1172
+    ],
+    [
+      605,
+      774
+    ],
+    [
+      1265,
+      1272
+    ],
+    [
+      1892,
+      1999
+    ],
+    [
+      1237,
+      1271
+    ],
+    [
+      1448,
+      1521
+    ]
+  ],
+  "missing": 0,
+  "constant_columns": [],
+  "n_invalid": 0,
+  "observed_range": [
+    0.0,
+    1353.0
+  ],
+  "uci": {
+    "archive": "https://archive.ics.uci.edu/static/public/72/multiple+features.zip",
+    "sha256": "898a50a7637f1ed5a8cee2493aaa0e7f4d52795c412f59b0969ec7c3046ee7bd",
+    "features_and_labels_match": true,
+    "license": "CC BY 4.0",
+    "source": "https://archive.ics.uci.edu/dataset/72/multiple+features"
+  }
+}

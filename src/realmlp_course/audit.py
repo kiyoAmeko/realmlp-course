@@ -79,7 +79,7 @@ def verify(
         else:
             for field, v in s.items():
                 np.testing.assert_allclose(v, metrics[field])
-    main = {k: v for k, v in metrics.items() if isinstance(v, (int, float))}
+    main = {k: v for k, v in metrics.items() if isinstance(v, int | float)}
     return dict(
         id=r.name,
         **asdict(r),

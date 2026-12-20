@@ -1,0 +1,38 @@
+{
+  "task": 359960,
+  "dataset": 40975,
+  "version": 3,
+  "input_sha256": "0a9d54851efdfd38878c900ca46d959e911d3ef118ab7999c4eae8ff62eb2ba4",
+  "url": "https://openml.org/data/v1/download/18116966/car.arff",
+  "checked_utc": "2026-12-20T05:34:39.727290+00:00",
+  "rows": 1728,
+  "features": 6,
+  "dtype": "int64",
+  "classes": [
+    "unacc",
+    "acc",
+    "good",
+    "vgood"
+  ],
+  "counts": [
+    1210,
+    384,
+    69,
+    65
+  ],
+  "duplicate_groups": [],
+  "missing": 0,
+  "constant_columns": [],
+  "n_invalid": 0,
+  "observed_range": [
+    0.0,
+    3.0
+  ],
+  "uci": {
+    "archive": "https://archive.ics.uci.edu/static/public/19/car+evaluation.zip",
+    "sha256": "1559d51dcf327f4f8c71b711ceed7fd95a382fc8d8e1998667f4f23b82860403",
+    "features_and_labels_match": true,
+    "license": "CC BY 4.0",
+    "source": "https://archive.ics.uci.edu/dataset/19/car+evaluation"
+  }
+}
