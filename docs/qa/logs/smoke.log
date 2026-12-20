@@ -1,0 +1,13 @@
+START E0_mfeat_real_s99_r811_p025_e10
+START E0_mfeat_mlp_s99_r811_p025
+START E0_car_real_s99_r811_p025_e10
+START E0_car_cat_s99_r811_p025
+START E0_mfeat_cat_s99_r811_p025
+FAIL E0_car_cat_s99_r811_p025 5.99 484
+START E0_car_mlp_s99_r811_p025
+FAIL E0_mfeat_cat_s99_r811_p025 6.24 499
+PASS E0_car_real_s99_r811_p025_e10 6.29 513
+PASS E0_mfeat_mlp_s99_r811_p025 6.45 513
+PASS E0_mfeat_real_s99_r811_p025_e10 6.84 541
+PASS E0_car_mlp_s99_r811_p025 6.45 506
+Some fits failed, see train.log and failure.json

@@ -1,0 +1,17 @@
+Name                             Stmts   Miss  Cover
+----------------------------------------------------
+src/realmlp_course/__init__.py       0      0   100%
+src/realmlp_course/__main__.py       3      3     0%
+src/realmlp_course/audit.py         83      4    95%
+src/realmlp_course/batch.py         77     10    87%
+src/realmlp_course/cards.py         38     18    53%
+src/realmlp_course/cli.py           73      4    95%
+src/realmlp_course/data.py          80     11    86%
+src/realmlp_course/metrics.py       12      0   100%
+src/realmlp_course/plots.py        119      0   100%
+src/realmlp_course/strict.py        20      2    90%
+src/realmlp_course/study.py         47      0   100%
+src/realmlp_course/summary.py       97      0   100%
+src/realmlp_course/worker.py        94     15    84%
+----------------------------------------------------
+TOTAL                              743     67    91%

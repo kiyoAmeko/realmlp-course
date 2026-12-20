@@ -1,0 +1,180 @@
+START E1_mfeat_cat_s01_r3407_p100
+START E1_mfeat_cat_s00_r42_p100
+START E1_mfeat_cat_s03_r17_p100
+START E1_mfeat_cat_s02_r2026_p100
+START E1_mfeat_cat_s05_r241_p100
+START E1_mfeat_cat_s06_r907_p100
+START E1_mfeat_cat_s04_r173_p100
+PASS E1_mfeat_cat_s05_r241_p100 205.09 562
+START E1_mfeat_cat_s07_r1069_p100
+PASS E1_mfeat_cat_s03_r17_p100 253.04 568
+START E1_mfeat_cat_s08_r1531_p100
+PASS E1_mfeat_cat_s06_r907_p100 270.72 570
+START E1_mfeat_cat_s09_r8243_p100
+PASS E1_mfeat_cat_s01_r3407_p100 295.15 563
+START E5_mfeat_cat_s00_r42_p025
+PASS E1_mfeat_cat_s02_r2026_p100 322.06 567
+START E5_mfeat_cat_s00_r42_p050
+PASS E1_mfeat_cat_s00_r42_p100 337.02 587
+START E5_mfeat_cat_s00_r42_p075
+PASS E1_mfeat_cat_s04_r173_p100 449.39 576
+START E5_mfeat_cat_s01_r3407_p025
+PASS E1_mfeat_cat_s07_r1069_p100 247.65 561
+START E5_mfeat_cat_s01_r3407_p050
+PASS E1_mfeat_cat_s09_r8243_p100 269.88 562
+START E5_mfeat_cat_s01_r3407_p075
+PASS E5_mfeat_cat_s00_r42_p050 241.69 566
+START E5_mfeat_cat_s02_r2026_p025
+PASS E5_mfeat_cat_s00_r42_p025 288.08 577
+START E5_mfeat_cat_s02_r2026_p050
+PASS E5_mfeat_cat_s00_r42_p075 259.23 567
+START E5_mfeat_cat_s02_r2026_p075
+PASS E1_mfeat_cat_s08_r1531_p100 382.0 576
+START E2_mfeat_real_s00_r42_p100_e10
+PASS E2_mfeat_real_s00_r42_p100_e10 59.3 549
+START E2_mfeat_real_s01_r3407_p100_e10
+PASS E5_mfeat_cat_s01_r3407_p025 256.97 577
+START E2_mfeat_real_s02_r2026_p100_e10
+PASS E2_mfeat_real_s01_r3407_p100_e10 60.52 549
+START E2_mfeat_real_s03_r17_p100_e10
+PASS E2_mfeat_real_s02_r2026_p100_e10 61.71 549
+START E2_mfeat_real_s04_r173_p100_e10
+PASS E5_mfeat_cat_s01_r3407_p050 341.91 574
+START E2_mfeat_real_s05_r241_p100_e10
+PASS E2_mfeat_real_s03_r17_p100_e10 58.71 548
+START E2_mfeat_real_s06_r907_p100_e10
+PASS E2_mfeat_real_s04_r173_p100_e10 59.75 549
+START E2_mfeat_real_s07_r1069_p100_e10
+PASS E5_mfeat_cat_s01_r3407_p075 290.35 569
+START E2_mfeat_real_s08_r1531_p100_e10
+PASS E5_mfeat_cat_s02_r2026_p025 282.78 570
+START E2_mfeat_real_s09_r8243_p100_e10
+PASS E2_mfeat_real_s05_r241_p100_e10 70.48 547
+START E3_mfeat_real_s00_r42_p100_e00
+PASS E2_mfeat_real_s06_r907_p100_e10 70.63 549
+START E3_mfeat_real_s00_r42_p100_e05
+PASS E5_mfeat_cat_s02_r2026_p075 292.18 566
+START E3_mfeat_real_s01_r3407_p100_e00
+PASS E2_mfeat_real_s07_r1069_p100_e10 70.11 549
+START E3_mfeat_real_s01_r3407_p100_e05
+PASS E2_mfeat_real_s08_r1531_p100_e10 68.29 548
+START E3_mfeat_real_s02_r2026_p100_e00
+PASS E5_mfeat_cat_s02_r2026_p050 323.53 572
+START E3_mfeat_real_s02_r2026_p100_e05
+PASS E2_mfeat_real_s09_r8243_p100_e10 71.48 549
+START E5_mfeat_real_s00_r42_p025_e10
+PASS E3_mfeat_real_s00_r42_p100_e00 68.65 547
+START E5_mfeat_real_s00_r42_p050_e10
+PASS E5_mfeat_real_s00_r42_p025_e10 40.55 544
+START E5_mfeat_real_s00_r42_p075_e10
+PASS E3_mfeat_real_s00_r42_p100_e05 76.17 551
+START E5_mfeat_real_s01_r3407_p025_e10
+PASS E3_mfeat_real_s01_r3407_p100_e00 79.11 549
+START E5_mfeat_real_s01_r3407_p050_e10
+PASS E3_mfeat_real_s02_r2026_p100_e00 71.91 547
+START E5_mfeat_real_s01_r3407_p075_e10
+PASS E3_mfeat_real_s01_r3407_p100_e05 75.95 549
+START E5_mfeat_real_s02_r2026_p025_e10
+PASS E3_mfeat_real_s02_r2026_p100_e05 70.38 549
+START E5_mfeat_real_s02_r2026_p050_e10
+PASS E5_mfeat_real_s00_r42_p050_e10 54.0 547
+START E5_mfeat_real_s02_r2026_p075_e10
+PASS E5_mfeat_real_s01_r3407_p025_e10 38.34 544
+START E1_mfeat_mlp_s00_r42_p100
+PASS E5_mfeat_real_s02_r2026_p025_e10 39.1 544
+START E1_mfeat_mlp_s01_r3407_p100
+PASS E1_mfeat_mlp_s00_r42_p100 16.65 519
+START E1_mfeat_mlp_s02_r2026_p100
+PASS E5_mfeat_real_s01_r3407_p050_e10 50.42 546
+START E1_mfeat_mlp_s03_r17_p100
+PASS E5_mfeat_real_s01_r3407_p075_e10 52.79 546
+START E1_mfeat_mlp_s04_r173_p100
+PASS E1_mfeat_mlp_s01_r3407_p100 12.78 518
+START E1_mfeat_mlp_s05_r241_p100
+PASS E1_mfeat_mlp_s02_r2026_p100 12.35 518
+START E1_mfeat_mlp_s06_r907_p100
+PASS E1_mfeat_mlp_s03_r17_p100 11.82 517
+START E1_mfeat_mlp_s07_r1069_p100
+PASS E5_mfeat_real_s00_r42_p075_e10 72.0 546
+START E1_mfeat_mlp_s08_r1531_p100
+PASS E1_mfeat_mlp_s04_r173_p100 11.94 518
+START E1_mfeat_mlp_s09_r8243_p100
+PASS E5_mfeat_real_s02_r2026_p050_e10 58.96 546
+START E5_mfeat_mlp_s00_r42_p025
+PASS E1_mfeat_mlp_s05_r241_p100 12.77 519
+START E5_mfeat_mlp_s00_r42_p050
+PASS E1_mfeat_mlp_s06_r907_p100 11.51 518
+START E5_mfeat_mlp_s00_r42_p075
+PASS E1_mfeat_mlp_s07_r1069_p100 11.46 518
+START E5_mfeat_mlp_s01_r3407_p025
+PASS E1_mfeat_mlp_s08_r1531_p100 11.27 518
+START E5_mfeat_mlp_s01_r3407_p050
+PASS E5_mfeat_mlp_s00_r42_p025 10.04 514
+START E5_mfeat_mlp_s01_r3407_p075
+PASS E1_mfeat_mlp_s09_r8243_p100 11.41 518
+START E5_mfeat_mlp_s02_r2026_p025
+PASS E5_mfeat_mlp_s00_r42_p050 11.57 514
+START E5_mfeat_mlp_s02_r2026_p050
+PASS E5_mfeat_real_s02_r2026_p075_e10 63.55 546
+START E5_mfeat_mlp_s02_r2026_p075
+PASS E5_mfeat_mlp_s00_r42_p075 13.16 516
+START E5_car_cat_s00_r42_p025
+PASS E5_mfeat_mlp_s01_r3407_p025 12.42 514
+START E5_car_cat_s00_r42_p050
+PASS E5_mfeat_mlp_s01_r3407_p050 12.95 514
+START E5_car_cat_s00_r42_p075
+PASS E5_mfeat_mlp_s02_r2026_p025 10.93 514
+START E5_car_cat_s01_r3407_p025
+PASS E5_mfeat_mlp_s01_r3407_p075 12.58 518
+START E5_car_cat_s01_r3407_p050
+PASS E5_mfeat_mlp_s02_r2026_p050 9.67 514
+START E5_car_cat_s01_r3407_p075
+PASS E5_car_cat_s00_r42_p025 8.14 508
+START E5_car_cat_s02_r2026_p025
+PASS E5_car_cat_s00_r42_p050 7.82 509
+START E5_car_cat_s02_r2026_p050
+PASS E5_mfeat_mlp_s02_r2026_p075 10.49 516
+START E5_car_cat_s02_r2026_p075
+PASS E5_car_cat_s00_r42_p075 7.57 515
+START E5_car_real_s00_r42_p025_e10
+PASS E5_car_cat_s01_r3407_p025 7.02 508
+START E5_car_real_s00_r42_p050_e10
+PASS E5_car_cat_s01_r3407_p050 7.46 511
+START E5_car_real_s00_r42_p075_e10
+PASS E5_car_cat_s01_r3407_p075 7.75 510
+START E5_car_real_s01_r3407_p025_e10
+PASS E5_car_cat_s02_r2026_p025 8.1 511
+START E5_car_real_s01_r3407_p050_e10
+PASS E5_car_cat_s02_r2026_p050 7.47 510
+START E5_car_real_s01_r3407_p075_e10
+PASS E5_car_cat_s02_r2026_p075 8.09 516
+START E5_car_real_s02_r2026_p025_e10
+PASS E5_car_real_s00_r42_p025_e10 12.8 509
+START E5_car_real_s02_r2026_p050_e10
+PASS E5_car_real_s00_r42_p050_e10 15.46 509
+START E5_car_real_s02_r2026_p075_e10
+PASS E5_car_real_s01_r3407_p025_e10 14.07 510
+START E5_car_mlp_s00_r42_p025
+PASS E5_car_real_s02_r2026_p025_e10 13.54 513
+START E5_car_mlp_s00_r42_p050
+PASS E5_car_real_s01_r3407_p050_e10 18.16 509
+START E5_car_mlp_s00_r42_p075
+PASS E5_car_real_s00_r42_p075_e10 21.1 509
+START E5_car_mlp_s01_r3407_p025
+PASS E5_car_real_s01_r3407_p075_e10 20.66 510
+START E5_car_mlp_s01_r3407_p050
+PASS E5_car_real_s02_r2026_p050_e10 17.25 509
+START E5_car_mlp_s01_r3407_p075
+PASS E5_car_mlp_s00_r42_p025 10.92 503
+START E5_car_mlp_s02_r2026_p025
+PASS E5_car_mlp_s00_r42_p050 9.53 503
+START E5_car_mlp_s02_r2026_p050
+PASS E5_car_mlp_s01_r3407_p025 10.66 504
+START E5_car_mlp_s02_r2026_p075
+PASS E5_car_mlp_s00_r42_p075 11.51 503
+PASS E5_car_real_s02_r2026_p075_e10 19.74 509
+PASS E5_car_mlp_s01_r3407_p050 11.39 504
+PASS E5_car_mlp_s02_r2026_p025 9.04 504
+PASS E5_car_mlp_s01_r3407_p075 9.92 505
+PASS E5_car_mlp_s02_r2026_p050 11.17 504
+PASS E5_car_mlp_s02_r2026_p075 10.38 504

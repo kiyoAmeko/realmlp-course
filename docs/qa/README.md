@@ -27,3 +27,15 @@
 ## 核对方法
 
 从根目录执行 `python scripts/verify_package.py`。安装依赖和验证数据后，可用 `python scripts/compare_repeats.py --repeat results/clean` 重新对照。要重做原始数值 MLP 的 D2，使用 bundle 中的 protocol-v1 标签，在独立目录运行 `python -m realmlp_course.batch E1,E5 work/official 1`，按模型筛出 mfeat 的 mlp。上游量化变换含未固定随机源，D2 不保证逐位重现。
+
+## 本地检查和版本回溯
+
+logs 中的 pytest.log 与 coverage.log 对应 31 项测试，统计对象为 src/realmlp_course，可选工具 coverage 7.10.6 单独安装。quality.log 为 Ruff 静态检查、格式和 uv pip check。ci_local.log 为本地安装后的小规模试验。其余日志为调度器输出，分批调度有跳过或重复的编号，单次指标以原始收据为准。终端日志中的工作区前缀替换为 <workspace>，去除行尾空格。单次拟合的原始文件和摘要另存于 results。
+
+在发布压缩包解压目录运行以下命令，可查看早期实现与本地自动化记录。Git 包仅含版本化源码和文档。结果目录、摘要清单、history.txt 和 bundle 为发布时另行附加。克隆后需另按 README 安装和下载数据。查看早期源码时将 PYTHONPATH 指向该检出目录的 src，不要把旧结果覆盖到发布目录。
+
+```bash
+git clone -b release docs/qa/RealMLP.bundle ../RealMLP-history
+git -C ../RealMLP-history log --oneline --decorate
+git -C ../RealMLP-history diff protocol-v1 39a39f7 -- src
+```

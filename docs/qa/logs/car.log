@@ -1,0 +1,40 @@
+START E1_car_cat_s00_r42_p100
+PASS E1_car_cat_s00_r42_p100 10.34 511
+START E1_car_cat_s01_r3407_p100
+PASS E1_car_cat_s01_r3407_p100 10.01 511
+START E1_car_cat_s02_r2026_p100
+PASS E1_car_cat_s02_r2026_p100 10.27 514
+START E1_car_cat_s03_r17_p100
+PASS E1_car_cat_s03_r17_p100 10.87 513
+START E1_car_cat_s04_r173_p100
+PASS E1_car_cat_s04_r173_p100 12.85 517
+START E1_car_mlp_s00_r42_p100
+PASS E1_car_mlp_s00_r42_p100 22.84 508
+START E1_car_mlp_s01_r3407_p100
+PASS E1_car_mlp_s01_r3407_p100 13.81 504
+START E1_car_mlp_s02_r2026_p100
+PASS E1_car_mlp_s02_r2026_p100 10.62 505
+START E1_car_mlp_s03_r17_p100
+PASS E1_car_mlp_s03_r17_p100 11.38 506
+START E1_car_mlp_s04_r173_p100
+PASS E1_car_mlp_s04_r173_p100 11.15 505
+START E2_car_real_s00_r42_p100_e10
+PASS E2_car_real_s00_r42_p100_e10 34.46 512
+START E2_car_real_s01_r3407_p100_e10
+PASS E2_car_real_s01_r3407_p100_e10 37.87 509
+START E2_car_real_s02_r2026_p100_e10
+PASS E2_car_real_s02_r2026_p100_e10 29.8 509
+START E2_car_real_s03_r17_p100_e10
+PASS E2_car_real_s03_r17_p100_e10 40.69 510
+START E2_car_real_s04_r173_p100_e10
+PASS E2_car_real_s04_r173_p100_e10 26.33 510
+START E2_car_real_s05_r241_p100_e10
+PASS E2_car_real_s05_r241_p100_e10 28.84 509
+START E2_car_real_s06_r907_p100_e10
+PASS E2_car_real_s06_r907_p100_e10 25.51 510
+START E2_car_real_s07_r1069_p100_e10
+PASS E2_car_real_s07_r1069_p100_e10 29.5 510
+START E2_car_real_s08_r1531_p100_e10
+PASS E2_car_real_s08_r1531_p100_e10 27.04 510
+START E2_car_real_s09_r8243_p100_e10
+PASS E2_car_real_s09_r8243_p100_e10 26.56 509

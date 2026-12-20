@@ -1,0 +1,42 @@
+Using Python 3.12.16 environment at: <workspace>/tmp/repeat/.venv
+Resolved 1 package in 8ms
+   Building realmlp-course @ file://<workspace>/tmp/ci
+      Built realmlp-course @ file://<workspace>/tmp/ci
+Prepared 1 package in 999ms
+warning: Failed to hardlink files; falling back to full copy. This may lead to degraded performance.
+         If the cache and target directories are on different filesystems, hardlinking may not be supported.
+         If this is intentional, set `export UV_LINK_MODE=copy` or use `--link-mode=copy` to suppress this warning.
+Installed 1 package in 3ms
+ + realmlp-course==1.0.0 (from file://<workspace>/tmp/ci)
+<workspace>/tmp/repeat/.venv/lib/python3.12/site-packages/dask/dataframe/__init__.py:49: FutureWarning:
+Dask dataframe query planning is disabled because dask-expr is not installed.
+
+You can install it with `pip install dask[dataframe]` or `conda install dask`.
+This will raise in a future version.
+
+  warnings.warn(msg, FutureWarning)
+car 1728 6 [1210, 384, 69, 65]
+mfeat 2000 216 [200, 200, 200, 200, 200, 200, 200, 200, 200, 200]
+START E0_car_cat_s99_r811_p025
+START E0_car_mlp_s99_r811_p025
+PASS E0_car_cat_s99_r811_p025 7.91 497
+START E0_car_real_s99_r811_p025_e10
+PASS E0_car_mlp_s99_r811_p025 7.96 502
+START E0_mfeat_cat_s99_r811_p025
+PASS E0_car_real_s99_r811_p025_e10 8.72 508
+START E0_mfeat_mlp_s99_r811_p025
+PASS E0_mfeat_cat_s99_r811_p025 10.4 545
+START E0_mfeat_real_s99_r811_p025_e10
+PASS E0_mfeat_mlp_s99_r811_p025 9.2 510
+PASS E0_mfeat_real_s99_r811_p025_e10 8.17 537
+<workspace>/tmp/repeat/.venv/lib/python3.12/site-packages/dask/dataframe/__init__.py:49: FutureWarning:
+Dask dataframe query planning is disabled because dask-expr is not installed.
+
+You can install it with `pip install dask[dataframe]` or `conda install dask`.
+This will raise in a future version.
+
+  warnings.warn(msg, FutureWarning)
+Verified paired rows, probabilities, scores, hashes and splits: 6
+phase
+E0    6
+dtype: int64

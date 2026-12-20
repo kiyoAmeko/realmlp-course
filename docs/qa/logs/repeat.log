@@ -1,0 +1,10 @@
+START E1_car_cat_s00_r42_p100
+PASS E1_car_cat_s00_r42_p100 9.44 515
+START E1_car_mlp_s00_r42_p100
+PASS E1_car_mlp_s00_r42_p100 15.25 505
+START E2_car_real_s00_r42_p100_e10
+PASS E2_car_real_s00_r42_p100_e10 29.98 510
+START E1_mfeat_mlp_s00_r42_p100
+PASS E1_mfeat_mlp_s00_r42_p100 14.53 518
+START E2_mfeat_real_s00_r42_p100_e10
+PASS E2_mfeat_real_s00_r42_p100_e10 59.34 547

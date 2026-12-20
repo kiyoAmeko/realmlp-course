@@ -1,0 +1,12 @@
+START E0_mfeat_cat_s99_r811_p025
+START E0_mfeat_real_s99_r811_p025_e10
+START E0_car_mlp_s99_r811_p025
+START E0_mfeat_mlp_s99_r811_p025
+START E0_car_cat_s99_r811_p025
+START E0_car_real_s99_r811_p025_e10
+PASS E0_car_cat_s99_r811_p025 6.69 500
+PASS E0_car_mlp_s99_r811_p025 6.85 505
+PASS E0_car_real_s99_r811_p025_e10 6.91 512
+PASS E0_mfeat_mlp_s99_r811_p025 7.02 514
+PASS E0_mfeat_real_s99_r811_p025_e10 7.09 542
+PASS E0_mfeat_cat_s99_r811_p025 8.09 548
