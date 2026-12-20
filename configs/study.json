@@ -27,7 +27,7 @@
   "analysis_splits":3,
   "threads":1,
   "models": {
-    "cat": {"class":"CatBoost_TD_Classifier","label":"CatBoost-TD","args":{"n_estimators":1000,"early_stopping_rounds":300,"max_depth":7,"lr":0.08}},
+    "cat": {"class":"CatBoost_TD_Classifier","label":"CatBoost-TD","args":{"n_estimators":1000,"max_depth":7,"lr":0.08}},
     "mlp": {"class":"MLP_RTDL_D_Classifier","label":"MLP-D","args":{"max_epochs":1000,"es_patience":20,"optimizer__weight_decay":0.01}},
     "real":{"class":"RealMLP_TD_Classifier","label":"RealMLP-TD","args":{"n_epochs":256,"batch_size":256,"lr":0.04,"use_ls":true,"ls_eps":0.1,"use_early_stopping":false}}
   },
