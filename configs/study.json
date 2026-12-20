@@ -13,7 +13,7 @@
       "paper_error": {"real":[0.008,0.006],"mlp":[0.011,0.006],"cat":[0.019,0.009]}
     },
     "mfeat": {
-      "task":359961, "dataset":12, "version":1, "n":2000, "p":216,
+      "task":359961, "dataset":12, "version":1, "n":2000, "p":216, "duplicates":6,
       "classes":["1","2","3","4","5","6","7","8","9","10"],
       "url":"https://openml.org/data/v1/download/12/mfeat-factors.arff",
       "sha256":"609d8f01dbf3f34a953617cc3586ddbb897d98013eba4ef4a4bf73791205ae5c",

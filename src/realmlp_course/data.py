@@ -33,7 +33,7 @@ def source(meta: dict, download: bool = False) -> Path:
 
 
 def load(meta: dict) -> tuple[np.ndarray, np.ndarray]:
-    """Parse fixed ARFF schemas. Reject missing or repeated objects."""
+    """Parse fixed ARFF schemas. Reject missing or unexpected duplicate counts."""
     text = source(meta).read_text(encoding="utf-8")
     offset = text.lower().index("@data") + 5
     df = pd.read_csv(
@@ -55,12 +55,18 @@ def load(meta: dict) -> tuple[np.ndarray, np.ndarray]:
             raise ValueError("Unregistered category")
     else:
         x = df.to_numpy(dtype=np.float32)
-    if (y < 0).any() or not np.isfinite(x).all() or df.duplicated().any():
-        raise ValueError("Unknown label, repeated object or nonfinite value")
+    if (
+        (y < 0).any()
+        or not np.isfinite(x).all()
+        or int(df.duplicated().sum()) != meta.get("duplicates", 0)
+    ):
+        raise ValueError(
+            "Unknown label, unexpected duplicate count or nonfinite value"
+        )
     return x, y
 
 
-def partition(y: np.ndarray, run: Run, base: int) -> dict:
+def partition(x: np.ndarray, y: np.ndarray, run: Run, base: int) -> dict:
     """Replicate the two ceil-based random permutations in PyTabKit.
 
     Subsets are stratified within the training pool only. Keep the order
@@ -75,6 +81,7 @@ def partition(y: np.ndarray, run: Run, base: int) -> dict:
     inner_seed = combine_seeds(n, run.split)
     inner = seeded_randperm(len(pool), device, inner_seed).numpy()
     train, val = np.split(pool[inner], [math.ceil(len(pool) * 0.75)])
+    swaps = group_duplicates(x, y, [train, val, test])
     sub_seed = base + run.split
     rng = np.random.default_rng(sub_seed)
     mask = np.zeros(len(train), dtype=bool)
@@ -86,6 +93,7 @@ def partition(y: np.ndarray, run: Run, base: int) -> dict:
         raise ValueError("Training class missing")
     return {
         "outer_seed": run.split,
+        "swaps": swaps,
         "inner_seed": inner_seed,
         "subset_seed": sub_seed,
         "train": used.tolist(),
@@ -93,3 +101,29 @@ def partition(y: np.ndarray, run: Run, base: int) -> dict:
         "test": test.tolist(),
         "unused": train[~mask].tolist(),
     }
+
+
+def group_duplicates(
+    x: np.ndarray, y: np.ndarray, parts: list[np.ndarray]
+) -> list:
+    """Co-locate identical vectors using deterministic same-class swaps."""
+    _, groups, counts = np.unique(
+        x, axis=0, return_inverse=True, return_counts=True
+    )
+    swaps = []
+    for g in np.flatnonzero(counts > 1):
+        ids = np.flatnonzero(groups == g)
+        if len(np.unique(y[ids])) != 1:
+            raise ValueError("Identical inputs have conflicting labels")
+        dest = next(part for part in parts if ids[0] in part)
+        for row in ids[1:]:
+            if row in dest:
+                continue
+            src = next(part for part in parts if row in part)
+            i = np.flatnonzero(src == row)[0]
+            j = np.flatnonzero(
+                (counts[groups[dest]] == 1) & (y[dest] == y[row])
+            )[0]
+            swaps.append([int(row), int(dest[j])])
+            src[i], dest[j] = dest[j], src[i]
+    return swaps
