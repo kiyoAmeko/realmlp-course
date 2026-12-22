@@ -16,3 +16,8 @@ catboost_info/
 *.pkl
 *.pt
 .ipynb_checkpoints/
+.idea/
+.vscode/
+.env.*
+!.env.example
+htmlcov/
